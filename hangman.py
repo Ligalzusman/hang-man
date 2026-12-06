@@ -11,7 +11,7 @@ WORDS = [
     "castle", "dragon", "planet", "bridge", "candle", "forest", "island",
     "jacket", "kitten", "laptop", "market", "orange", "pirate", "rabbit",
     "silver", "ticket", "violin", "winter", "yellow", "puzzle", "coffee",
-    "github", "python",
+    "github", "python", "large",
 ]
 MAX_WRONG = 6
 
