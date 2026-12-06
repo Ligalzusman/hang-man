@@ -7,7 +7,7 @@ print("hiii")
 
 # ===== Settings =====
 WORDS = [
-    "apple", "banana", "garden", "window", "rocket", "pencil", "guitar",
+    "Mango", "banana", "garden", "window", "rocket", "pencil", "guitar",
     "castle", "dragon", "planet", "bridge", "candle", "forest", "island",
     "jacket", "kitten", "laptop", "market", "orange", "pirate", "rabbit",
     "silver", "ticket", "violin", "winter", "yellow", "puzzle", "coffee",
