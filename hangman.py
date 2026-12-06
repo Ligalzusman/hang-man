@@ -6,6 +6,8 @@ print("hiii")
 
 
 # ===== Settings =====
+print("Hello World")
+
 WORDS = [
     "Mango", "banana", "garden", "window", "rocket", "pencil", "guitar",
     "castle", "dragon", "planet", "bridge", "candle", "forest", "island",
