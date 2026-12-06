@@ -1,3 +1,5 @@
+print("hi GIDI")
+
 import random
 
 # ===== Settings =====
