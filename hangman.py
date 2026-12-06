@@ -1,3 +1,5 @@
+print("hi yuval")
+
 import random
 
 # ===== Settings =====
