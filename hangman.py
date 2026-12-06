@@ -2,6 +2,9 @@ print("hi GIDI")
 
 import random
 
+print("hiii")
+
+
 # ===== Settings =====
 WORDS = [
     "apple", "banana", "garden", "window", "rocket", "pencil", "guitar",
