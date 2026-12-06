@@ -1,6 +1,8 @@
 import random
 
 # ===== Settings =====
+print("Hello World")
+
 WORDS = [
     "apple", "banana", "garden", "window", "rocket", "pencil", "guitar",
     "castle", "dragon", "planet", "bridge", "candle", "forest", "island",
