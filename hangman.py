@@ -1,5 +1,6 @@
 print("hi GIDI")
 print("hi")
+print("dudu")
 
 import random
 
