@@ -1,5 +1,5 @@
 """Tkinter window for the hangman game in hangman.py."""
-
+print("beni|")
 import tkinter as tk
 
 from hangman import MAX_WRONG, STAGES, WORDS, show_word
